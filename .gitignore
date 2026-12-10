@@ -1,0 +1,18 @@
+# Raw data: written by the download step, never edited, never committed
+data-raw/*
+!data-raw/.gitkeep
+
+# R and Positron
+.Rhistory
+.RData
+.Rproj.user/
+.positron/
+
+# Quarto
+.quarto/
+manuscript/_manuscript/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+.DS_Store

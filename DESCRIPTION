@@ -1,0 +1,24 @@
+Package: workshop
+Title: Reproducible Research with R and AI
+Version: 0.0.1
+Authors@R:
+    person("First", "Last", role = c("aut", "cre"))
+Description: The analysis of the workshop case study, from raw data to a
+    manuscript draft.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    dplyr,
+    ggplot2,
+    readr,
+    tidyr
+Suggests:
+    devtools,
+    ellmer,
+    knitr,
+    quarto,
+    rmarkdown,
+    roxygen2,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

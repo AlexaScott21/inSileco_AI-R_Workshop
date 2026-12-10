@@ -1,0 +1,31 @@
+---
+title: "Title of the manuscript"
+author:
+  - name: First Last
+bibliography: references.bib
+---
+
+## Introduction
+
+<!-- Written by the instructors. -->
+
+## Methods
+
+<!-- Drafted on Day 2 from the code in R/ and analysis/run.R, then checked against it. -->
+
+## Results
+
+<!-- The figure and the numbers, read from outputs/. -->
+
+## Discussion
+
+<!-- Written by the instructors. -->
+
+## Use of AI
+
+<!-- The AI-use statement: the tool, what it was used for, and what the authors reviewed. -->
+
+## References
+
+::: {#refs}
+:::
