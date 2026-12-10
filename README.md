@@ -1,5 +1,7 @@
 # Reproducible research with R and AI
 
+Alexa Scott, 2026-12-10
+
 Your project for the two-day workshop "Reproducible research with R and AI". You build it with Claude Code during the workshop: an analysis that runs from raw data to a manuscript draft with one command.
 
 ## Start
