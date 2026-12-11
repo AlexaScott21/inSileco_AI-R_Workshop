@@ -38,6 +38,11 @@ readr::write_csv(parameters, "outputs/parameters.csv")
 
 
 # 4. Plot, and save the figure to outputs/
+ggplot2::ggsave("outputs/spread.png", plot_spread(spread, parameters),
+                width = 6, height = 4, dpi = 300, bg = "white")
+ggplot2::ggsave("outputs/map.png",
+                map_spread(occ, by_years = c(1995, 2005, 2015, 2026)),
+                width = 8, height = 7, dpi = 300, bg = "white")
 
 
 # 5. Render the manuscript draft
