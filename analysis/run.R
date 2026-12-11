@@ -25,6 +25,10 @@ occ <- clean_occurrences(
 
 
 # 3. Analyse
+# Count the records by year, status, and record type.
+records <- summarise_records(occ)
+dir.create("outputs", showWarnings = FALSE)
+readr::write_csv(records, "outputs/records.csv")
 
 
 # 4. Plot, and save the figure to outputs/
