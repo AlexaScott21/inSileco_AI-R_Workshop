@@ -30,6 +30,12 @@ records <- summarise_records(occ)
 dir.create("outputs", showWarnings = FALSE)
 readr::write_csv(records, "outputs/records.csv")
 
+# Count the watersheds reached each year, and fit a logistic curve to it.
+spread <- summarise_spread(occ)
+readr::write_csv(spread, "outputs/spread.csv")
+parameters <- fit_spread(spread)
+readr::write_csv(parameters, "outputs/parameters.csv")
+
 
 # 4. Plot, and save the figure to outputs/
 
