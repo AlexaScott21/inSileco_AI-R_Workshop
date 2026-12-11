@@ -11,7 +11,17 @@ download_data(
 
 
 # 2. Clean the occurrences
-occ <- clean_occurrences("data-raw/Round_Goby.csv")
+# Read every column as text, so codes such as key and hybas_id stay text;
+# clean_occurrences() converts the coordinates to numbers.
+occurrences <- readr::read_csv(
+  "data-raw/Round_Goby.csv",
+  col_types = readr::cols(.default = readr::col_character()),
+  progress = FALSE
+)
+occ <- clean_occurrences(
+  occurrences,
+  exclude_status = c("failed", "extirpated", "eradicated")
+)
 
 
 # 3. Analyse
